@@ -1,0 +1,48 @@
+{
+  "key": "ai-development-v1",
+  "title": "AI Development Fundamentals",
+  "questions": [
+    {
+      "id": "evaluation-split",
+      "prompt": "You tuned your model on a validation set. Which data should you use to estimate its final performance?",
+      "options": ["The training set", "The same validation set", "An untouched test set", "Only examples the model already got right"],
+      "correct": 2,
+      "explanation": "A held-out test set estimates how well your final model generalizes. Repeatedly checking it during tuning can bias that estimate."
+    },
+    {
+      "id": "embeddings",
+      "prompt": "What do text embeddings help a semantic search system compare?",
+      "options": ["The meaning of text passages", "The names of the source files", "The number of API requests", "The exact punctuation in each document"],
+      "correct": 0,
+      "explanation": "Embeddings represent text as vectors. Similarity between vectors can help retrieve passages with related meanings even when they use different words."
+    },
+    {
+      "id": "rag",
+      "prompt": "An assistant needs to answer questions about a handbook that changes weekly. What does retrieval-augmented generation do?",
+      "options": ["Retrains the model on every question", "Fetches relevant handbook passages and supplies them as context", "Increases randomness so answers vary", "Caches the first answer indefinitely"],
+      "correct": 1,
+      "explanation": "Retrieval-augmented generation supplies relevant source material at inference time. Updating the searchable handbook lets the assistant draw on revised content."
+    },
+    {
+      "id": "structured-output",
+      "prompt": "Your app expects a model response with a title and a numeric rating. What should it do before using the response?",
+      "options": ["Assume the prompt guarantees valid fields", "Treat every field as plain text", "Retry every response, even when it is valid", "Validate the response against the expected schema"],
+      "correct": 3,
+      "explanation": "Schema validation catches missing fields, incorrect types, and other invalid outputs before they reach application logic."
+    },
+    {
+      "id": "data-leakage",
+      "prompt": "Which feature would leak information into a model that predicts whether a support ticket will be escalated?",
+      "options": ["The ticket's initial category", "The ticket's initial message", "The escalation timestamp recorded after the outcome", "The hour the ticket was opened"],
+      "correct": 2,
+      "explanation": "The escalation timestamp is available only after the outcome. Training with it gives the model information it would never have when making a prediction."
+    },
+    {
+      "id": "regression-eval",
+      "prompt": "You change a prompt used in production. How can you check whether the change improved the assistant?",
+      "options": ["Compare both prompts on the same representative cases using a defined rubric", "Compare only the length of their answers", "Test the new prompt on easier cases", "Pick whichever prompt produced the best single example"],
+      "correct": 0,
+      "explanation": "A shared set of representative cases and a consistent rubric make results comparable and help uncover regressions alongside improvements."
+    }
+  ]
+}

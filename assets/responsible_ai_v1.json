@@ -1,0 +1,41 @@
+{
+  "key": "responsible-ai-v1",
+  "title": "Responsible AI",
+  "questions": [
+    {
+      "id": "subgroup-evaluation",
+      "prompt": "A classifier has high overall accuracy. How can you look for uneven performance across user groups?",
+      "options": ["Round the overall accuracy", "Measure relevant errors separately for each group", "Increase the model size", "Evaluate only the largest group"],
+      "correct": 1,
+      "explanation": "Aggregate accuracy can hide poor performance for a smaller group. Compare relevant error rates and check sample sizes before interpreting differences."
+    },
+    {
+      "id": "data-minimization",
+      "prompt": "Your support assistant needs an order number to check a delivery. Which input is the best starting point?",
+      "options": ["The customer's complete account export", "The full payment card number", "The order number and only the additional fields needed", "Every support conversation the customer has had"],
+      "correct": 2,
+      "explanation": "Data minimization limits what you collect and send to the fields the task requires. This reduces the amount of personal data exposed if something goes wrong."
+    },
+    {
+      "id": "human-review",
+      "prompt": "An assistant produces a low-confidence recommendation that could deny someone a service. What should the workflow do?",
+      "options": ["Send it to a qualified human reviewer with relevant context", "Automatically deny the request", "Hide the low confidence from reviewers", "Ask the same model to approve its own recommendation"],
+      "correct": 0,
+      "explanation": "Human review gives someone the context and authority to resolve uncertain, consequential cases before the recommendation affects a person."
+    },
+    {
+      "id": "monitoring",
+      "prompt": "After launch, the kind of requests your model receives changes substantially. What should you do first?",
+      "options": ["Reuse the original test score as proof it still works", "Turn off monitoring while usage stabilizes", "Raise the confidence threshold without testing", "Sample recent requests and measure performance on them"],
+      "correct": 3,
+      "explanation": "Recent representative samples help reveal whether changed inputs are causing real errors. Use measured performance to decide whether you need to adjust the system."
+    },
+    {
+      "id": "source-verification",
+      "prompt": "An AI assistant gives a factual answer with a citation. What is the best way to verify it?",
+      "options": ["Assume the presence of a link makes it accurate", "Open the source and check that it supports the specific claim", "Count how many citations appear", "Check whether the assistant sounds confident"],
+      "correct": 1,
+      "explanation": "A citation can be relevant without supporting the claim. Verify the source itself and compare the claim against what it actually says."
+    }
+  ]
+}
